@@ -1,0 +1,9 @@
+import React from 'react';
+export default function ProjectVisual({type='threadline',large=false}){
+ return <div className={`project-art art-${type}${large?' art-large':''}`} aria-label={`${type} website visual preview`}>
+  <div className="art-browser"><span/><span/><span/><small>{type==='threadline'?'THREADLINE / SHOP':type==='barber'?'BARBER STUDIO':'SOUND / MUSIC STORE'}</small></div>
+  {type==='threadline'&&<div className="art-screen thread-screen"><div className="thread-nav">THREADLINE <span>NEW · WOMEN · MEN · ACCESSORIES</span><i>⌕　 BAG (0)</i></div><div className="thread-title">Everyday,<br/><em>elevated.</em></div><div className="thread-products"><div className="thread-product t-one"><b>01</b></div><div className="thread-product t-two"><b>02</b></div><div className="thread-product t-three"><b>03</b></div></div><div className="thread-caption">A considered wardrobe, made to move.</div></div>}
+  {type==='barber'&&<div className="art-screen barber-screen"><div className="barber-nav">BARBER <b>STUDIO</b><span>MENU　 ABOUT　 SERVICES　 BOOK</span></div><div className="barber-copy"><small>CRAFT · CULTURE · CUTS</small><strong>Find your<br/><i>style.</i></strong><p>Good hair. Good people.<br/>No shortcuts.</p><button>BOOK A CHAIR ↗</button></div><div className="barber-photo"><div className="barber-chair"/><div className="barber-light"/></div><div className="barber-bottom">PRECISION WITH PERSONALITY / EST. 2024</div></div>}
+  {type==='music'&&<div className="art-screen music-screen"><div className="music-nav">SOUNDROOM <span>INSTRUMENTS　 GEAR　 OUR STORY　</span></div><div className="music-heading">MAKE<br/><span>some noise.</span></div><div className="music-gear"><div className="gear-guitar"><i/><b/><em/></div><div className="gear-amp"><span/><span/><span/></div><div className="gear-pedal">SOUND<br/>ROOM</div></div><div className="music-footer">FIND YOUR SOUND <b>SHOP GEAR ↗</b></div></div>}
+ </div>
+}
